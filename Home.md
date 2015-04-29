@@ -1,5 +1,6 @@
 This program will take input from an http get an write it to a file.
 
+## run# git clone https://github.com/polinchw/camel-file-writer.git
 ## run# mvn clean install
 ## run# copy the project's war file into tomcat's webapp directory
 ## run# test it by placing this in your browser:
